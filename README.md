@@ -4,7 +4,7 @@
 
 **Desktop notifications: small boxes at the top right, and nothing running while none arrive.**
 
-![Rust](https://img.shields.io/badge/language-Rust-orange) ![Unlicense](https://img.shields.io/badge/license-Unlicense-green) ![Platform](https://img.shields.io/badge/platform-Linux-blue) ![Stay Amazing](https://img.shields.io/badge/Stay-Amazing-important) [![Energy: A](https://img.shields.io/badge/energy-A-008700)](https://github.com/isene/grade#grades-measured)
+![Rust](https://img.shields.io/badge/language-Rust-orange) ![Unlicense](https://img.shields.io/badge/license-Unlicense-green) ![Platform](https://img.shields.io/badge/platform-Linux-blue) ![Stay Amazing](https://img.shields.io/badge/Stay-Amazing-important) [![Energy class A](https://raw.githubusercontent.com/isene/grade/HEAD/badges/A.svg "Energy class A")](https://github.com/isene/grade#grades-measured)
 
 herald answers on D-Bus as the desktop's notification service, the one `notify-send` and every program talk to. Each notification shows as a box at the top right, coloured by how urgent it is. Part of the [Fe₂O₃ Rust terminal suite](https://github.com/isene/fe2o3).
 
